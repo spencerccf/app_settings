@@ -1,3 +1,6 @@
+## 9.1.1
+- fix: raise SwiftPM macOS platform minimum to 10.15 to match `FlutterFramework`. With 10.14, Xcode fails the macOS build with `The package product 'FlutterFramework' requires minimum platform version 10.15 for the macOS platform, but this target supports 10.14` - [#290](https://github.com/spencerccf/app_settings/pull/290)
+
 ## 9.1.0
 - Updates the minimum supported SDK version to Flutter 3.44/Dart 3.12, as required by the [built-in Kotlin migration guide for plugin authors](https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-plugin-authors) - [#288](https://github.com/spencerccf/app_settings/issues/288)
 - Migrates to built-in Kotlin. `android/build.gradle` no longer applies `kotlin-android` (and no longer reads `android.builtInKotlin` itself); Flutter applies KGP for consumers that have not opted into built-in Kotlin. `kotlinOptions` is replaced by `kotlin { compilerOptions }`. This also fixes Flutter 3.47+ apps on AGP 9 that leave `android.builtInKotlin` unset, which Flutter treats as `true` but the previous check treated as `false`.
