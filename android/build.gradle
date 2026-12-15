@@ -1,5 +1,5 @@
-group 'com.spencerccf.app_settings'
-version '1.0-SNAPSHOT'
+group = 'com.spencerccf.app_settings'
+version = '1.0-SNAPSHOT'
 
 buildscript {
     ext {
@@ -30,7 +30,7 @@ apply plugin: 'com.android.library'
 android {
     compileSdk = 36
 
-    namespace 'com.spencerccf.app_settings'
+    namespace = 'com.spencerccf.app_settings'
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
